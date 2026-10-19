@@ -12,23 +12,23 @@ export default function Hero() {
       </div>
 
       <div className={styles.portraitWrap} aria-hidden="true">
-        <Image
+        {/* <Image
           src={profile.mainPhoto}
           alt=""
           fill
           priority
           sizes="(max-width: 767px) 62vw, 360px"
           className={styles.portrait}
-        />
+        /> */}
       </div>
 
-      <button
+      {/* <button
         className={styles.mediaControl}
         type="button"
         aria-label="Pause avatar animation"
       >
         <Pause size={14} strokeWidth={2} />
-      </button>
+      </button> */}
 
       <div className={styles.content}>
         <div className={styles.intro}>
